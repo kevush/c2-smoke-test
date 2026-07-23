@@ -1,0 +1,10 @@
+{
+  "name": "c2-smoke-test",
+  "version": "1.0.0",
+  "description": "C2 Finn-loop smoke test",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo 'no tests yet'"
+  }
+}
